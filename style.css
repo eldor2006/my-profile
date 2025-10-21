@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f7f7f7;
+    color: #222;
+  }
+  
+  header {
+    background: #002855;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  nav {
+    background: #01467f;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  section {
+    padding: 30px;
+  }
+  
+  .card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  /* Bog‘lanish bo‘limi */
+  .contact-section {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+  }
+  
+  .contact-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 30px;
+  }
+  
+  .contact-card {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    width: 180px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+  }
+  
+  .contact-card i {
+    color: #00aced;
+    margin-bottom: 10px;
+  }
+  
+  .contact-card p {
+    margin: 0;
+    color: #fff;
+  }
+  
+  .contact-card a {
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  .contact-card a:hover {
+    text-decoration: underline;
+  }
+  
+  footer {
+    background: #002855;
+    color: white;
+    text-align: center;
+    padding: 15px;
+  }
+  
